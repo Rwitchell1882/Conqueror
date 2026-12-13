@@ -15,7 +15,7 @@ Controls
 .Progress to the next phase
 .Restart the game
 
-Conqueror is primarily inspired by the game 'Risk', especially the phase system that I implemented. However, I created an original map and simplified combat-system.
+Conqueror is primarily inspired by the game 'Risk', especially the phase system that I implemented. However, I created an original map and simplified combat-system. https://instructions.hasbro.com/en-gb/instruction/risk-game
 
 Development Issues
 .The map stretching out and distorting whenever the game went into fullscreen
